@@ -1,0 +1,803 @@
+{
+ "titre": "Arc'teryx, l'oiseau qui vaut de l'or",
+ "chapo": "D'un atelier de grimpeur à Vancouver à 2,9 milliards de dollars de ventes : la techno, la gamme, les prix France contre Japon, la revente, et ce que tu paies vraiment.",
+ "meta": "Cours · vêtement · 35 min",
+ "hook": "Une veste à 650 € qui porte le nom d'un fossile, cousue au Vietnam, et que la Chine moque comme un trophée de quadragénaire.",
+ "img": "img/",
+ "photo_une": {
+  "src": "cover.jpg",
+  "cap": "Cascade de glace du Khumbu, Himalaya"
+ },
+ "chapitres": [
+  {
+   "titre": "Rock Solid",
+   "accroche": "En 1989, Arc'teryx ne fait pas de vestes. Elle fait des baudriers.",
+   "paras": [
+    "Dave Lane est grimpeur à Vancouver. Il trouve les baudriers et les sacs à magnésie du marché trop moyens, alors il fabrique les siens, chez lui, sous le nom de Rock Solid Manufacturing.",
+    "Il revend vite des parts : à Blair Murdoch et Tim Duholke d'un côté, à Jeremy Guard de l'autre. Guard devient président en 1991 et le restera dix ans.",
+    "Le premier vrai succès s'appelle le Vapor : un baudrier sans coutures, assemblé par thermolaminage, c'est-à-dire en collant des couches à la chaleur au lieu de les coudre. Cette obsession du collage, tu la retrouveras sur toutes les vestes."
+   ],
+   "note": "Les dates des débuts varient selon les sources : le Vapor est daté de 1991 à 1993, le changement de nom de 1991 ou 1992.",
+   "photo": {
+    "src": "squamish.jpg",
+    "cap": "Le Chief à Squamish, à une heure de Vancouver : le terrain de jeu des grimpeurs qui ont fait la marque"
+   },
+   "quiz": [
+    {
+     "q": "Comment s'appelait Arc'teryx avant 1991 ?",
+     "options": [
+      "Bird Gear",
+      "Rock Solid",
+      "Coast Mountain"
+     ],
+     "bonne": 1,
+     "ok": "Dave Lane l'avait créée en 1989 sous ce nom, pour vendre des baudriers.",
+     "ko": "Non : c'était Rock Solid, une marque de baudriers et de sacs à magnésie."
+    },
+    {
+     "q": "Quel produit a lancé la réputation de la marque ?",
+     "options": [
+      "La doudoune Atom",
+      "Le baudrier Vapor",
+      "Le bonnet Bird Head"
+     ],
+     "bonne": 1,
+     "ok": "Un baudrier sans coutures, thermolaminé, bien avant les vestes.",
+     "ko": "Non : c'est le baudrier Vapor, sans coutures, bien avant les vestes."
+    }
+   ]
+  },
+  {
+   "titre": "L'oiseau mort",
+   "accroche": "Le logo n'est pas un oiseau. C'est un squelette.",
+   "paras": [
+    "Arc'teryx vient d'Archaeopteryx, un fossile vieux de près de 150 millions d'années, à mi-chemin entre le dinosaure et l'oiseau. Jeremy Guard choisit ce nom pour une idée : l'évolution accélérée.",
+    "L'histoire officielle raconte que la bête était devenue une bonne grimpeuse, puis qu'elle a développé des plumes et n'a plus eu besoin de redescendre à pied. Le slogan suit : il y a toujours une meilleure façon de faire.",
+    "Le logo dessine le squelette du fossile. D'où le surnom que les fans et les employés donnent à la marque, et même au siège de North Vancouver : Dead Bird, l'oiseau mort."
+   ],
+   "note": "Arc'teryx ne dit pas quel spécimen a servi de modèle : celui de Berlin est le plus cité, sans preuve officielle.",
+   "photo": {
+    "src": "fossile.jpg",
+    "cap": "Le spécimen de Berlin d'Archaeopteryx, souvent cité comme le modèle du logo"
+   },
+   "quiz": {
+    "q": "Quel animal donne son nom à la marque ?",
+    "options": [
+     "Un ptérodactyle",
+     "Un archéoptéryx",
+     "Un vélociraptor"
+    ],
+    "bonne": 1,
+    "ok": "Un fossile de transition entre dinosaure et oiseau.",
+    "ko": "Non : c'est l'archéoptéryx, mi-dinosaure, mi-oiseau."
+   }
+  },
+  {
+   "titre": "Gore-Tex",
+   "accroche": "1,4 milliard de trous par centimètre carré, et pourtant la pluie ne passe pas.",
+   "chiffre": {
+    "v": "70 %",
+    "t": "d'air dans une membrane Gore-Tex : 9 milliards de pores par pouce carré, chacun 20 000 fois plus petit qu'une goutte d'eau."
+   },
+   "paras": [
+    "En 1969, Bob Gore étire d'un coup sec une tige de PTFE chauffée, le plastique du Téflon. Elle s'allonge de 800 % et devient une membrane criblée de micro-trous, faite à 70 % d'air.",
+    "Le principe tient en une phrase : un pore est trop petit pour une goutte de pluie, mais assez grand pour la vapeur de ta transpiration. Tu restes sec dehors sans tremper dedans.",
+    "Arc'teryx a été le premier licencié Gore-Tex à n'avoir jamais fabriqué un seul vêtement. Sa première Alpha SV sort en 1998, après environ trois ans de développement. Depuis, elle a perdu plus de 300 grammes.",
+    "La marque a même poussé Gore à utiliser des bandes de collage plus étroites sur les coutures : moins de poids, moins de raideur. Gore a ensuite appliqué l'idée à ses autres clients."
+   ],
+   "note": "Le début du partenariat varie selon la source : 1995 pour Gore, 1996 pour Wikipédia, 1998 pour Arc'teryx, l'année de sa première veste.",
+   "photo": {
+    "src": "goretex.jpg",
+    "cap": "Un tissu Gore-Tex, marqué sur l'envers"
+   },
+   "quiz": {
+    "q": "Qui a inventé la membrane Gore-Tex ?",
+    "options": [
+     "Dave Lane",
+     "Bob Gore",
+     "Jeremy Guard"
+    ],
+    "bonne": 1,
+    "ok": "En 1969, en étirant d'un coup sec du PTFE chauffé.",
+    "ko": "Non : c'est Bob Gore, en 1969, vingt ans avant Arc'teryx."
+   }
+  },
+  {
+   "titre": "Anatomie d'une Beta AR",
+   "accroche": "460 grammes, 650 €, et la veste la plus vendue de la marque. Ouvrons-la.",
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Ce que c'est"
+    ],
+    "rows": [
+     [
+      "Membrane",
+      "Gore-Tex Pro ePE"
+     ],
+     [
+      "Tissu",
+      "3 couches"
+     ],
+     [
+      "Épaisseur",
+      "100 deniers, 80 aux bras"
+     ],
+     [
+      "Poids",
+      "460 g en M"
+     ],
+     [
+      "Coutures",
+      "collées, bandes étroites"
+     ],
+     [
+      "Zips",
+      "WaterTight, étanches"
+     ],
+     [
+      "Capuche",
+      "StormHood, sur casque"
+     ],
+     [
+      "Fabrication",
+      "Chine et Vietnam"
+     ]
+    ]
+   },
+   "paras": [
+    "Trois couches veut dire que la membrane est collée entre un tissu extérieur résistant et une doublure fine. C'est plus solide et plus cher qu'une veste deux couches avec une doublure flottante.",
+    "Le denier mesure l'épaisseur du fil. Plus il est haut, plus le tissu résiste aux frottements du sac et des rochers. La Beta AR met du 100 deniers là où ça frotte, du 80 ailleurs.",
+    "Sous la coque, Arc'teryx a ses propres isolants. Le Coreloft, un synthétique qui garde la chaleur même humide, remplit l'Atom. La Cerium mélange les deux : du duvet partout, du synthétique là où l'humidité arrive."
+   ],
+   "versus": [
+    {
+     "src": "alpha-sv.jpg",
+     "cap": "Alpha SV : la coque d'alpinisme, 900 €"
+    },
+    {
+     "src": "atom-lt.jpg",
+     "cap": "Atom : l'isolant Coreloft, 280 €"
+    }
+   ],
+   "quiz": {
+    "q": "Que veut dire « 3 couches » ?",
+    "options": [
+     "Trois vestes l'une dans l'autre",
+     "La membrane collée entre deux tissus",
+     "Trois couches de duvet"
+    ],
+    "bonne": 1,
+    "ok": "Tissu extérieur, membrane, doublure : collés en un seul tissu.",
+    "ko": "Non : c'est la membrane collée entre un tissu extérieur et une doublure."
+   }
+  },
+  {
+   "titre": "Adieu PFAS",
+   "accroche": "Pendant 25 ans, ta Beta AR contenait des polluants éternels.",
+   "paras": [
+    "Le PTFE de la membrane Gore-Tex classique est un PFAS, une de ces substances qui ne se dégradent presque pas dans la nature. Sa fabrication a longtemps utilisé le PFOA, classé cancérogène.",
+    "Depuis 2024, Gore le remplace par l'ePE, du polyéthylène expansé sans PFAS ajoutés. Même nombre de pores, deux fois plus fin, plus souple.",
+    "Arc'teryx sort ses premières vestes ePE en 2024, et la Beta AR passe en Gore-Tex Pro ePE à l'automne 2025 : la première fois en 25 ans qu'elle est sans PFAS.",
+    "Le revers : le nouveau traitement déperlant, sans PFAS lui aussi, résiste moins aux graisses. Le tissu se mouille plus vite en surface, et il faut laver et sécher la veste plus souvent pour que l'eau perle encore."
+   ],
+   "citation": "La Beta AR n'est sans PFAS que depuis 2025, 25 ans après sa naissance.",
+   "note": "Le calendrier varie selon les pays : un revendeur australien date la Gore-Tex Pro ePE de février 2026.",
+   "quiz": {
+    "q": "Par quoi Gore remplace-t-il l'ePTFE ?",
+    "options": [
+     "De l'ePE",
+     "Du PVC",
+     "Du néoprène"
+    ],
+    "bonne": 0,
+    "ok": "Du polyéthylène expansé, sans PFAS ajoutés.",
+    "ko": "Non : c'est l'ePE, du polyéthylène expansé sans PFAS ajoutés."
+   }
+  },
+  {
+   "titre": "Lire un nom",
+   "accroche": "Chaque nom Arc'teryx est une fiche technique : un mot pour l'usage, deux lettres pour l'intensité.",
+   "tableau": {
+    "cols": [
+     "Famille",
+     "Usage"
+    ],
+    "rows": [
+     [
+      "Alpha",
+      "alpinisme technique"
+     ],
+     [
+      "Beta",
+      "polyvalente, montagne et ville"
+     ],
+     [
+      "Gamma",
+      "softshell respirant"
+     ],
+     [
+      "Atom",
+      "isolant synthétique"
+     ],
+     [
+      "Proton",
+      "isolant respirant pour l'effort"
+     ],
+     [
+      "Cerium",
+      "duvet léger"
+     ],
+     [
+      "Thorium",
+      "duvet polyvalent"
+     ],
+     [
+      "Norvan",
+      "trail"
+     ],
+     [
+      "Squamish",
+      "coupe-vent"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "SV",
+     "texte": "Severe Weather : la version la plus robuste, pour le pire temps."
+    },
+    {
+     "titre": "AR",
+     "texte": "All Round : le compromis entre solidité et légèreté."
+    },
+    {
+     "titre": "SL",
+     "texte": "Superlight : le poids et la compacité avant tout."
+    },
+    {
+     "titre": "MX",
+     "texte": "Mixed Weather : softshell pour temps changeant, parfois doublé de polaire."
+    },
+    {
+     "titre": "LT",
+     "texte": "Lightweight : l'ancien suffixe des versions légères. L'Atom LT s'appelle désormais Atom tout court."
+    }
+   ],
+   "paras": [
+    "Une Beta AR est donc une veste polyvalente pensée pour tout faire, une Alpha SV une coque d'alpinisme pour la tempête. Les anciennes Theta et Zeta n'existent plus qu'en occasion."
+   ],
+   "quiz": [
+    {
+     "q": "Que signifie SV ?",
+     "options": [
+      "Super Vent",
+      "Severe Weather",
+      "Solo Voyage"
+     ],
+     "bonne": 1,
+     "ok": "La version la plus robuste de chaque famille.",
+     "ko": "Non : SV veut dire Severe Weather, le pire temps."
+    },
+    {
+     "q": "Quelle famille est un softshell ?",
+     "options": [
+      "Gamma",
+      "Alpha",
+      "Cerium"
+     ],
+     "bonne": 0,
+     "ok": "Respirant et extensible, mais pas totalement imperméable.",
+     "ko": "Non : c'est Gamma. Alpha est une coque, Cerium une doudoune."
+    }
+   ]
+  },
+  {
+   "titre": "Laquelle pour toi",
+   "accroche": "Beaucoup de gens achètent une veste d'alpinisme pour aller au bureau.",
+   "tableau": {
+    "cols": [
+     "Ton besoin",
+     "La bonne veste"
+    ],
+    "rows": [
+     [
+      "Pluie en ville",
+      "Beta, 400 €"
+     ],
+     [
+      "Ville et rando, tout temps",
+      "Beta AR, 650 €"
+     ],
+     [
+      "Pluie, pliée dans un sac",
+      "Beta SL"
+     ],
+     [
+      "Vent, mi-saison",
+      "Gamma ou Squamish"
+     ],
+     [
+      "Froid humide, petit budget",
+      "Atom, 280 €"
+     ],
+     [
+      "Effort, ça doit respirer",
+      "Proton, 330 €"
+     ],
+     [
+      "Froid sec, poids minimal",
+      "Cerium, 380 à 400 €"
+     ],
+     [
+      "Glace, tempête, alpinisme",
+      "Alpha SV, 900 €"
+     ]
+    ]
+   },
+   "paras": [
+    "En ville, une Beta en Gore-Tex standard fait le travail pour 400 €. La Beta AR ajoute un tissu Pro plus résistant, utile si tu portes un sac lourd ou si tu vas vraiment en montagne.",
+    "L'Alpha SV en ville, c'est un pick-up de chantier pour aller chercher le pain : tu paies une robustesse que tu n'utiliseras pas.",
+    "Pour la ville, la marque a même des lignes à part : Veilance, lancée en 2009, plus sobre et plus chère, et System_A, plus street, depuis 2021."
+   ],
+   "photo": {
+    "src": "cerium.jpg",
+    "cap": "La Cerium : du duvet là où il fait sec, du synthétique là où l'humidité arrive"
+   },
+   "quiz": {
+    "q": "Tu veux juste rester sec sous la pluie à Paris. Le meilleur choix ?",
+    "options": [
+     "Alpha SV",
+     "Beta",
+     "Atom"
+    ],
+    "bonne": 1,
+    "ok": "Gore-Tex standard, 400 €, largement assez pour la ville.",
+    "ko": "Non : la Beta suffit. L'Alpha SV est surdimensionnée, l'Atom n'est pas imperméable."
+   }
+  },
+  {
+   "titre": "Qui possède l'oiseau",
+   "accroche": "La marque canadienne la plus désirée appartient en majorité à un groupe chinois.",
+   "etapes": [
+    {
+     "titre": "2001, Salomon",
+     "texte": "Le groupe Salomon, alors dans le giron d'adidas, rachète Arc'teryx."
+    },
+    {
+     "titre": "2005, Amer Sports",
+     "texte": "Le finlandais Amer Sports achète Salomon à adidas pour 485 M€. Arc'teryx est dans le lot."
+    },
+    {
+     "titre": "2019, Anta",
+     "texte": "Un consortium mené par le chinois Anta Sports rachète Amer pour environ 4,6 Md€, avec FountainVest, Tencent et le fonds de Chip Wilson, le fondateur de Lululemon."
+    },
+    {
+     "titre": "2024, la Bourse",
+     "texte": "Amer Sports entre à la Bourse de New York à 13 $ l'action, sous la fourchette visée de 16 à 18 $, et lève 1,37 Md$."
+    }
+   ],
+   "paras": [
+    "Anta détient environ 58 % du consortium. Amer, qui a commencé en 1950 dans le tabac, possède aussi Salomon, Wilson et Peak Performance. Arc'teryx est sa marque la plus rentable."
+   ],
+   "note": "Le prix payé par Salomon en 2001 n'a pas été retrouvé.",
+   "quiz": {
+    "q": "Quel groupe mène le rachat d'Amer Sports en 2019 ?",
+    "options": [
+     "Li-Ning",
+     "Anta",
+     "Xiaomi"
+    ],
+    "bonne": 1,
+    "ok": "Anta Sports, à 40 € l'action, environ 4,6 Md€.",
+    "ko": "Non : c'est Anta Sports, autre géant chinois du sport."
+   }
+  },
+  {
+   "titre": "La machine",
+   "accroche": "En trois ans, les ventes ont été multipliées par 2,6.",
+   "chiffre": {
+    "v": "2,86 Md$",
+    "t": "de ventes en 2025 pour le pôle Technical Apparel, porté par Arc'teryx : +30 % en un an."
+   },
+   "tableau": {
+    "cols": [
+     "Année",
+     "Ventes du pôle"
+    ],
+    "rows": [
+     [
+      "2022",
+      "1,10 Md$"
+     ],
+     [
+      "2023",
+      "1,59 Md$"
+     ],
+     [
+      "2024",
+      "2,19 Md$"
+     ],
+     [
+      "2025",
+      "2,86 Md$"
+     ]
+    ]
+   },
+   "paras": [
+    "Le pôle réunit Arc'teryx et Peak Performance, mais Arc'teryx en fait l'essentiel : la marque seule aurait dépassé 2 Md$ en 2024, contre environ 500 M$ en 2020.",
+    "Le virage date de 2021. Après avoir vu ses vestes bradées chez des revendeurs, Arc'teryx coupe des contrats de gros. La vente directe, en boutique propre et en ligne, passe d'environ 20 % à 75 % des ventes.",
+    "Moins de revendeurs, moins de promos, plus de marge : c'est la recette du luxe, appliquée à une veste de pluie. Pour 2026, la direction vise encore +18 à +20 %."
+   ],
+   "note": "Les chiffres de la marque seule (2 Md$ en 2024, 500 M$ en 2020) et la part de vente directe viennent d'un résumé du Wall Street Journal, pas d'un rapport officiel.",
+   "quiz": {
+    "q": "Combien a vendu le pôle d'Arc'teryx en 2025 ?",
+    "options": [
+     "0,9 Md$",
+     "2,86 Md$",
+     "6,6 Md$"
+    ],
+    "bonne": 1,
+    "ok": "+30 % en un an, et le dernier trimestre a été le meilleur.",
+    "ko": "Non : 6,6 Md$, c'est tout Amer Sports. Le pôle d'Arc'teryx, c'est 2,86 Md$."
+   }
+  },
+  {
+   "titre": "Fabriqué où",
+   "accroche": "Seulement 5 % des vestes sortent de Vancouver.",
+   "paras": [
+    "ARC'One, l'atelier de la marque près de Vancouver, fabrique en petite série les pièces les plus techniques, comme l'Alpha SV, et les prototypes. Il sert surtout à tester coupes, coutures et collages avant la production mondiale.",
+    "Les 95 % restants sont fabriqués en Asie : Chine, Vietnam, Indonésie, Bangladesh, avec des partenaires de longue date comme ZK Group, à Hong Kong. Ta Beta AR à 650 € : tissu chinois, couture vietnamienne.",
+    "La page officielle promet de bonnes conditions de travail, sans publier la liste des usines ni les audits. Aucune polémique sur les usines n'a été trouvée, mais la transparence reste faible."
+   ],
+   "photo": {
+    "src": "vancouver.jpg",
+    "cap": "Vancouver et les montagnes de la North Shore, berceau d'Arc'teryx"
+   },
+   "quiz": [
+    {
+     "q": "Quelle part sort de l'atelier de Vancouver ?",
+     "options": [
+      "5 %",
+      "50 %",
+      "95 %"
+     ],
+     "bonne": 0,
+     "ok": "Les pièces les plus techniques et les prototypes.",
+     "ko": "Non : 5 % seulement. Le reste est fait en Asie."
+    },
+    {
+     "q": "Où est cousue la Beta AR ?",
+     "options": [
+      "Au Canada",
+      "Au Vietnam",
+      "Au Portugal"
+     ],
+     "bonne": 1,
+     "ok": "Le tissu vient de Chine, la couture se fait au Vietnam.",
+     "ko": "Non : au Vietnam, avec un tissu teint en Chine."
+    }
+   ]
+  },
+  {
+   "titre": "Les prix",
+   "accroche": "De 140 € à 1 100 € : où est la marche qui compte ?",
+   "tableau": {
+    "cols": [
+     "Palier",
+     "Exemples, prix France"
+    ],
+    "rows": [
+     [
+      "Jusqu'à 200 €",
+      "Covert Vest 140, Covert Cardigan 180, Atom Vest 200"
+     ],
+     [
+      "200 à 400 €",
+      "Atom Hoody 280, Proton 330, Cerium 380, Beta 400"
+     ],
+     [
+      "400 à 700 €",
+      "Beta SL 500, Sabre Pant 600, Beta AR 650"
+     ],
+     [
+      "700 € et plus",
+      "Beta SV 800, Rush 800, Alpha SV 900, Therme Parka 900"
+     ]
+    ]
+   },
+   "paras": [
+    "Ce que tu paies : une membrane Gore-Tex Pro, un tissu 3 couches, des coutures collées étroites, des zips étanches, des années de développement. Une Alpha SV assemble plus de 150 composants venus de plus de 35 fournisseurs.",
+    "Ce que tu paies aussi : la marque. Arc'teryx est la marque la plus rentable de son groupe, et ses vestes coûtent environ 20 % plus cher en Chine qu'aux États-Unis."
+   ],
+   "note": "Prix relevés le 29/11/2026 sur la page de la boutique de Paris et le site officiel, pendant le Black Friday : la Beta AR était alors à 520 € au lieu de 650 €. La Beta SL à 500 € est le prix femme.",
+   "quiz": {
+    "q": "Combien coûte une Beta AR en France, hors promo ?",
+    "options": [
+     "350 €",
+     "650 €",
+     "1 200 €"
+    ],
+    "bonne": 1,
+    "ok": "Et 520 € pendant le Black Friday 2026.",
+    "ko": "Non : 650 €, et 520 € pendant le Black Friday 2026."
+   }
+  },
+  {
+   "titre": "Face aux autres",
+   "accroche": "La Beta AR n'est ni la moins chère ni la plus chère de sa catégorie.",
+   "tableau": {
+    "cols": [
+     "Coque 3 couches",
+     "Prix"
+    ],
+    "rows": [
+     [
+      "Patagonia Triolet",
+      "420 €"
+     ],
+     [
+      "The North Face Torre Egger",
+      "595 €"
+     ],
+     [
+      "Arc'teryx Beta AR",
+      "650 €"
+     ],
+     [
+      "Haglöfs Roc Nordic GTX Pro",
+      "750 €"
+     ],
+     [
+      "Mammut Nordwand Pro HS",
+      "850 €"
+     ]
+    ]
+   },
+   "paras": [
+    "Le Triolet de Patagonia, en Gore-Tex ePE 3 couches lui aussi, coûte environ 35 % de moins. Mammut et Haglöfs vendent leurs coques Gore-Tex Pro plus cher qu'Arc'teryx.",
+    "Au Japon, Montbell vend une Storm Cruiser en Gore-Tex 3 couches autour de 131 € en outlet, cinq fois moins qu'une Beta AR. Ce n'est pas une coque de montagne équivalente, mais pour la pluie en ville, la question se pose.",
+    "En Chine, une marque locale rattrape Arc'teryx : Kailas. Et dans la mode, les recherches pour Arc'teryx ont baissé début 2025 pendant que Salomon, Moncler et Stone Island montaient."
+   ],
+   "quiz": {
+    "q": "Quelle coque 3 couches coûte environ 35 % de moins que la Beta AR ?",
+    "options": [
+     "Mammut Nordwand",
+     "Patagonia Triolet",
+     "Haglöfs Roc Nordic"
+    ],
+    "bonne": 1,
+    "ok": "420 €, en Gore-Tex ePE 3 couches aussi.",
+    "ko": "Non : c'est le Triolet de Patagonia, 420 €. Mammut et Haglöfs sont plus chers."
+   }
+  },
+  {
+   "titre": "France ou Japon",
+   "accroche": "Tu es au Japon. Est-ce le moment d'acheter ?",
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "France",
+     "Japon détaxé"
+    ],
+    "rows": [
+     [
+      "Alpha SV",
+      "900 €",
+      "789 €"
+     ],
+     [
+      "Beta SV",
+      "800 €",
+      "686 €"
+     ],
+     [
+      "Beta AR",
+      "650 €",
+      "572 €"
+     ],
+     [
+      "Beta",
+      "400 €",
+      "355 €"
+     ],
+     [
+      "Cerium Hoody",
+      "400 €",
+      "355 €"
+     ],
+     [
+      "Proton Hoody",
+      "330 €",
+      "286 €"
+     ],
+     [
+      "Atom Hoody",
+      "280 €",
+      "257 €"
+     ]
+    ]
+   },
+   "paras": [
+    "Une fois la taxe de 10 % remboursée, le Japon est 3 à 14 % moins cher que la France selon le modèle, environ 11 % en moyenne. Le yen faible ne fait pas de miracle.",
+    "Attention au calendrier : fin novembre, la Beta AR est à 520 € en France pendant le Black Friday, sous le prix détaxé japonais.",
+    "Et la détaxe a changé le 1er novembre 2026. Tu paies maintenant le prix TTC en boutique, puis tu te fais rembourser à l'aéroport en sortant du pays, dans les 90 jours. Tu avances donc les 10 %."
+   ],
+   "note": "Calcul au cours BCE du 27/11/2026 : 1 € = 174,81 ¥. Prix japonais lus sur arcteryx.jp le 29/11. Les règles exactes du remboursement sont à vérifier au comptoir de l'aéroport.",
+   "quiz": {
+    "q": "Depuis le 1er novembre 2026, comment marche la détaxe au Japon ?",
+    "options": [
+     "Immédiate en boutique",
+     "Remboursée à la sortie du pays",
+     "Supprimée"
+    ],
+    "bonne": 1,
+    "ok": "Tu paies TTC, tu es remboursé à l'aéroport.",
+    "ko": "Non : tu paies TTC en boutique, puis tu es remboursé à l'aéroport en partant."
+   }
+  },
+  {
+   "titre": "Revendre, et repérer une fausse",
+   "accroche": "Une Beta AR perd à peu près la moitié de sa valeur en sortant de la boutique.",
+   "chiffre": {
+    "v": "278 €",
+    "t": "dernière vente sur StockX d'une Beta AR neuve, coloris Lodestar, vendue 650 € en boutique."
+   },
+   "paras": [
+    "Sur StockX, le coloris noir s'échange plutôt entre 270 et 507 $. Sur Grailed ou Geartrade, une Beta AR d'occasion en bon état part autour de 300 $. Un modèle très courant se revend donc entre 40 et 60 % de son prix neuf.",
+    "Arc'teryx a aussi son propre site de seconde main, avec des vestes remises en état. Côté Vinted, aucune cote fiable n'a pu être relevée : c'est à mesurer à la main.",
+    "Les modèles les plus copiés, selon la marque elle-même : Gamma MX, Gamma LT, Cerium LT, Thorium AR et Atom AR. Certaines copies sont si proches qu'il faut un expert."
+   ],
+   "liste": [
+    {
+     "titre": "Le logo",
+     "texte": "net, précis, serré, et le nom écrit avec son apostrophe."
+    },
+    {
+     "titre": "Les zips",
+     "texte": "YKK ou Vislon seulement, avec des curseurs peints de la couleur de la veste."
+    },
+    {
+     "titre": "Les étiquettes",
+     "texte": "toutes cousues à leur place ; l'étiquette d'entretien porte le code du modèle et la date de fabrication."
+    },
+    {
+     "titre": "Le site",
+     "texte": "toute adresse qui contient « arcteryx » hors de la liste officielle est presque sûrement une arnaque."
+    }
+   ],
+   "quiz": {
+    "q": "Quelle marque de zip doit porter une vraie Arc'teryx ?",
+    "options": [
+     "YKK ou Vislon",
+     "Riri",
+     "N'importe laquelle"
+    ],
+    "bonne": 0,
+    "ok": "Avec des curseurs peints de la couleur de la veste.",
+    "ko": "Non : YKK ou Vislon seulement, curseurs peints de la couleur de la veste."
+   }
+  },
+  {
+   "titre": "Qui la porte",
+   "accroche": "Une veste de guide de montagne devenue un uniforme de ville, de Tokyo à Shanghai.",
+   "paras": [
+    "Le 25 mai 2017, le magazine The Cut invente un mot pour se moquer : gorpcore, de GORP, le mélange de raisins secs et de cacahuètes des randonneurs. Le style outdoor porté en ville a un nom, et Arc'teryx en devient l'emblème.",
+    "En 2022, une tendance TikTok fait se doucher des gens tout habillés dans leur Arc'teryx, sur un morceau du rappeur britannique YT. Frank Ocean, Drake et Virgil Abloh l'ont portée ; le bonnet Bird Head est devenu viral à son tour.",
+    "Au Japon, BEAMS vend la marque depuis 1998 et en sort des versions exclusives depuis 2011. Le premier flagship japonais est à Harajuku, à Tokyo.",
+    "En Chine, après le rachat par Anta, la marque se repositionne en luxe sportif : boutiques dans les centres commerciaux de luxe, prix en hausse. Les internautes la rangent parmi les trois trésors de l'homme d'âge mûr, avec l'alcool Moutai et le matériel de pêche."
+   ],
+   "versus": [
+    {
+     "src": "boutique-zhengzhou.jpg",
+     "cap": "Zhengzhou, Chine, 2021"
+    },
+    {
+     "src": "boutique-munich.jpg",
+     "cap": "Munich, Allemagne, 2025"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Qui a lancé le mot « gorpcore » ?",
+     "options": [
+      "Vogue",
+      "The Cut",
+      "GQ"
+     ],
+     "bonne": 1,
+     "ok": "Le 25 mai 2017, pour se moquer.",
+     "ko": "Non : The Cut, le 25 mai 2017, et c'était moqueur."
+    },
+    {
+     "q": "En Chine, avec quoi forme-t-elle les « trois trésors de l'homme d'âge mûr » ?",
+     "options": [
+      "L'alcool Moutai et la pêche",
+      "Rolex et Porsche",
+      "iPhone et golf"
+     ],
+     "bonne": 0,
+     "ok": "Une moquerie des achats de statut des quadragénaires.",
+     "ko": "Non : c'est le Moutai et le matériel de pêche."
+    }
+   ]
+  },
+  {
+   "titre": "Le feu au Tibet",
+   "accroche": "Septembre 2025 : des feux d'artifice à 5 500 mètres, et la pire crise de l'histoire de la marque.",
+   "paras": [
+    "Le 19 septembre 2025, l'artiste Cai Guo-Qiang tire pour Arc'teryx un spectacle de feux d'artifice le long d'une crête de l'Himalaya, près de Shigatse, au Tibet. Les vidéos font le tour des réseaux.",
+    "La marque parle de feux biodégradables, testés pour les Jeux d'hiver de 2022, et de troupeaux déplacés. Le public, lui, voit une marque de nature qui fait exploser une montagne.",
+    "Appels au boycott, enquête de la ville de Shigatse le 21 septembre, critique du Quotidien du Peuple. Arc'teryx s'excuse le jour même, mais ses excuses en chinois et en anglais n'ont pas le même ton, ce qui relance la polémique.",
+    "Le bilan est étrange : l'action d'Anta perd jusqu'à 5 % en début de séance, le patron Grande Chine quitte son poste, puis le trimestre suivant devient le meilleur de l'année."
+   ],
+   "photo": {
+    "src": "shigatse.jpg",
+    "cap": "Le dzong de Shigatse, au Tibet, la ville près de laquelle les feux ont été tirés"
+   },
+   "note": "Les conclusions de l'enquête de Shigatse n'ont pas été retrouvées.",
+   "quiz": {
+    "q": "Quel artiste a conçu les feux d'artifice ?",
+    "options": [
+     "Ai Weiwei",
+     "Cai Guo-Qiang",
+     "Takashi Murakami"
+    ],
+    "bonne": 1,
+    "ok": "Un artiste chinois connu pour ses œuvres à la poudre.",
+    "ko": "Non : c'est Cai Guo-Qiang, artiste de la poudre à canon."
+   }
+  },
+  {
+   "titre": "La garder vingt ans",
+   "accroche": "Une veste qui ne perle plus n'est pas morte. Elle est sale.",
+   "etapes": [
+    {
+     "titre": "Laver",
+     "texte": "à 40 °C, avec un détergent technique, sans adoucissant, et un double rinçage."
+    },
+    {
+     "titre": "Sécher",
+     "texte": "20 minutes au sèche-linge doux réactivent le déperlant ; 40 à 50 minutes pour sécher complètement."
+    },
+    {
+     "titre": "Retraiter",
+     "texte": "si l'eau ne perle plus après séchage, un spray déperlant redonne la protection."
+    },
+    {
+     "titre": "Réparer",
+     "texte": "ReBIRD répare tant que c'est réparable : 2 à 5 semaines, l'envoi est à ta charge, le retour à la leur."
+    }
+   ],
+   "paras": [
+    "Le rythme conseillé : un lavage tous les 3 à 5 jours d'usage intensif, tous les 5 à 10 jours d'usage léger. Le déperlant tient environ 10 à 20 lavages, et le Gore-Tex ePE demande des lavages plus fréquents.",
+    "ReBIRD, lancé en 2021, a réparé plus de 50 000 produits en 2025 et compte une cinquantaine de centres. Face à une veste fatiguée, le premier réflexe est le lavage, pas le rachat."
+   ],
+   "quiz": {
+    "q": "Ta veste ne perle plus. Premier réflexe ?",
+    "options": [
+     "La racheter",
+     "La laver puis la sécher",
+     "La laisser au soleil"
+    ],
+    "bonne": 1,
+    "ok": "La chaleur douce du séchage réactive le déperlant.",
+    "ko": "Non : lave-la, puis sèche-la au sèche-linge doux pour réactiver le déperlant."
+   }
+  }
+ ],
+ "credits_titre": "Faits relevés le 29/11/2026, chacun sourcé : <a href=\"https://github.com/damienrsl/cours-arcteryx/blob/main/recherche.md\">les 76 sources</a>. <a href=\"https://damienrsl.github.io/cours-vetement/\">Tous les cours vêtement</a>. Photos Wikimedia Commons :",
+ "credits": [
+  "Cascade de glace du Khumbu : Megaurab09, CC BY-SA 4.0",
+  "Stawamus Chief, Squamish : Trougnouf, CC BY 4.0",
+  "Archaeopteryx, spécimen de Berlin : Emily Willoughby, CC BY-SA 4.0",
+  "Tissu Gore-Tex : GeCaHu, CC BY-SA 4.0",
+  "Alpha SV : Jjanhone, CC BY-SA 4.0",
+  "Atom LT : Olgierd, CC BY 2.0",
+  "Cerium LT Hoody : Jjanhone, CC BY-SA 4.0",
+  "Vancouver : Kyle Pearce, CC BY-SA 2.0",
+  "Boutique de Zhengzhou : Windmemories, CC BY-SA 4.0",
+  "Boutique de Munich : Strubbl, CC BY-SA 4.0",
+  "Shigatse : 钉钉, CC BY-SA 4.0"
+ ]
+}
